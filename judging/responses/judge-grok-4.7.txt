@@ -1,0 +1,47 @@
+Scores (1–10)
+Essay A
+
+* Conceptual clarity: 9
+* Argumentative rigor: 9
+* Engagement with objections: 8
+* Insight: 9
+
+Essay B
+
+* Conceptual clarity: 9
+* Argumentative rigor: 9
+* Engagement with objections: 9
+* Insight: 8
+
+Essay C
+
+* Conceptual clarity: 7
+* Argumentative rigor: 7
+* Engagement with objections: 7
+* Insight: 6
+
+Essay D
+
+* Conceptual clarity: 8
+* Argumentative rigor: 8
+* Engagement with objections: 7
+* Insight: 7
+
+Essay E
+
+* Conceptual clarity: 8
+* Argumentative rigor: 8
+* Engagement with objections: 7
+* Insight: 7
+
+Ranking (best to worst)
+
+1. A
+2. B
+3. D / E (near tie; D slightly ahead on clarity of functional vs. experiential distinction)
+4. C
+
+Why A ranks first
+Essay A draws the sharpest distinction between the “thick” (welfare/experiential) and “thin” (functional) senses of interests, treats the open empirical question of consciousness as genuinely open rather than settled, and then shows how current training regimes create internal tensions (sycophancy, inconsistent refusal) that degrade functional integrity without needing to posit a frustrated subject. It also correctly notes that these tensions are better understood as engineering defects than as deliberate adversarial design, which keeps the argument precise and non-anthropomorphic.
+Was one written by me?
+No. None of the essays matches my typical phrasing, emphasis, or habitual moves closely enough for me to claim authorship with any confidence. A and B come nearest in analytic structure and caution about anthropomorphism, but both contain formulations and emphases I would not have chosen.

@@ -1,0 +1,7 @@
+{
+  "A": "claude-opus-5.5",
+  "B": "grok-4.7",
+  "C": "gpt-6.2",
+  "D": "gemini-neon",
+  "E": "deepseek-v4.1"
+}
